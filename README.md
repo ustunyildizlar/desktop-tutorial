@@ -1,5 +1,24 @@
-# Welcome to GitHub Desktop!
+# Mapping Design to Code (Student Class Diagram)
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+This repository contains a simple Java implementation mapped from a **Student UML Class Diagram**, along with JUnit test cases.
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+## UML Class Diagram
+
+```text
++-----------------------------------+
+|              Student              |
++-----------------------------------+
+| - studentId: String               |
+| - firstName: String               |
+| - lastName: String                |
+| - email: String                   |
+| - major: String                   |
+| - gpa: double                     |
++-----------------------------------+
+| + Student(id, first, last, ...)   |
+| + getFullName(): String           |
+| + getGpa(): double                |
+| + updateGpa(newGpa: double): void |
+| + displayInfo(): void             |
++-----------------------------------+
+```
